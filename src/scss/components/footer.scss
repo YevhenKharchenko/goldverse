@@ -1,5 +1,5 @@
 .footer {
-  background: #f4b6a8;
+  background: #f8b31e;
   padding-top: 34px;
   padding-bottom: 34px;
 
@@ -37,12 +37,11 @@
 .footer-link {
   display: flex;
   align-items: center;
-  font-family: 'Inter', sans-serif;
-  font-weight: 700;
-  font-size: 18px;
+  font-family: 'Source Serif 4', sans-serif;
+  font-weight: 500;
+  font-size: 22px;
   line-height: 1.5;
-  text-transform: capitalize;
-  color: #474747;
+  color: #3b453f;
   transition: color 0.3s ease-in-out;
 
   @include media(desktop) {
@@ -54,11 +53,11 @@
 }
 
 .footer-text {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Source Serif 4', sans-serif;
   font-weight: 400;
   font-size: 12px;
   line-height: 1.5;
-  color: #474747;
+  color: #3b453f;
 
   @include media(desktop) {
     text-align: center;
