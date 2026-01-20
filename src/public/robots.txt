@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://glowra.space/sitemap.xml
+Sitemap: https://goldverse.space/sitemap.xml

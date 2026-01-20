@@ -1,0 +1,63 @@
+.story-section {
+}
+
+.story-bg-wrapper {
+  padding-top: 80px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    padding-top: 150px;
+    max-width: 1440px;
+  }
+}
+
+.story-container {
+  padding: 0;
+
+  @include media(desktop) {
+    padding: 0 80px;
+  }
+}
+
+.story-content-wrapper {
+  @include media(desktop) {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+  }
+}
+
+.story-text-wrapper {
+  max-width: 335px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 20px;
+
+  @include media(desktop) {
+    max-width: 522px;
+    margin: 0;
+  }
+}
+
+.story-title {
+  @include media(desktop) {
+  }
+}
+
+.story-text {
+  font-family: 'Source Serif 4', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #f8f8f8;
+
+  @include media(desktop) {
+  }
+}
+
+.story-img {
+  @include media(desktop) {
+  }
+}
